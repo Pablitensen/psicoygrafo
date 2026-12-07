@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NE4CTSZ12N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NE4CTSZ12N');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario de contacto | Psico & Grafo - Lic. Marisa Martínez</title>
+<meta name="description" content="Formulario de contacto para consultas de psicología online y grafología con Lic. Marisa Martínez (MN 676716).">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Lic. Marisa Martínez">
+<meta name="theme-color" content="#6b9080">
+<link rel="icon" type="image/jpeg" href="src/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="canonical" href="https://psicoygrafo.com.ar/formulario.html">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --sage:#6b9080;
+  --sage-mid:#8fb5a7;
+  --sage-light:#c8ddd7;
+  --sage-pale:#edf4f1;
+  --clay:#b87d6a;
+  --clay-light:#e8cfc4;
+  --clay-pale:#faf4f1;
+  --ink:#212b26;
+  --ink-mid:#4a5a54;
+  --ink-faint:#8a9a94;
+  --mist:#f6faf8;
+  --white:#ffffff;
+  --border:rgba(33,43,38,0.1);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;color:var(--ink);background:var(--mist);line-height:1.7;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 7%;height:70px;background:rgba(255,255,255,0.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none}
+.logo-img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--sage)}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--ink);letter-spacing:.04em}
+.logo-text em{font-style:italic;color:var(--sage);margin:0 .1em}
+nav ul{list-style:none;display:flex;gap:2.2rem}
+nav ul a{text-decoration:none;color:var(--ink-mid);font-size:.8rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;position:relative;transition:color .2s}
+nav ul a::after{content:'';position:absolute;left:0;bottom:-3px;width:0;height:1.5px;background:var(--sage);transition:width .25s}
+nav ul a:hover{color:var(--sage)}
+nav ul a:hover::after{width:100%}
+.nav-cta{background:var(--sage);color:var(--white);text-decoration:none;padding:.5rem 1.5rem;border-radius:50px;font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,transform .15s}
+.nav-cta:hover{background:var(--ink);transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:70px;left:0;right:0;z-index:199;background:rgba(255,255,255,0.98);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);flex-direction:column;padding:1.5rem 7%;gap:0}
+.mobile-menu.open{display:flex}
+.mobile-menu a{text-decoration:none;color:var(--ink-mid);font-size:.95rem;font-weight:400;letter-spacing:.04em;text-transform:uppercase;padding:1rem 0;border-bottom:1px solid var(--border)}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu .mob-cta{margin-top:1rem;background:var(--sage);color:var(--white);text-align:center;padding:.85rem;border-radius:50px;font-weight:500;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em;border-bottom:none}
+.page-wrap{padding:110px 7% 80px;max-width:1100px;margin:0 auto}
+.sec-label{font-size:.7rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:.6rem}
+.page-title{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:1rem}
+.page-lead{font-size:.95rem;color:var(--ink-mid);font-weight:300;max-width:680px;line-height:1.8;margin-bottom:2.5rem}
+.form-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:3.5rem;align-items:start}
+.form-info p{font-size:.93rem;color:var(--ink-mid);font-weight:300;line-height:1.85;margin-bottom:1.2rem}
+.contact-links{display:flex;flex-direction:column;gap:.85rem;margin-top:1.5rem}
+.contact-link{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;border:1px solid var(--border);border-radius:14px;text-decoration:none;color:inherit;background:var(--white);transition:border-color .2s,box-shadow .2s,transform .2s}
+.contact-link:hover{border-color:var(--sage-light);box-shadow:0 4px 20px rgba(107,144,128,.1);transform:translateX(4px)}
+.link-ico{width:40px;height:40px;border-radius:11px;background:var(--sage-pale);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.link-txt strong{display:block;font-size:.83rem;font-weight:500;color:var(--ink)}
+.link-txt span{font-size:.78rem;color:var(--ink-faint)}
+.notice-box{margin-top:1.8rem;background:var(--sage-pale);border:1px solid var(--sage-light);border-radius:16px;padding:1.25rem 1.4rem}
+.notice-box h3{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--sage);margin-bottom:.5rem}
+.notice-box p{font-size:.84rem;color:var(--ink-mid);font-weight:300;line-height:1.7;margin:0}
+.notice-box a{color:var(--sage);text-decoration:underline}
+.notice-box a:hover{color:var(--ink)}
+.form-card{background:var(--white);border:1px solid var(--border);border-radius:20px;padding:2rem;box-shadow:0 12px 40px rgba(107,144,128,.08)}
+.cform{display:flex;flex-direction:column;gap:1rem}
+.cform label{font-size:.78rem;font-weight:500;letter-spacing:.04em;color:var(--ink-mid);margin-bottom:.25rem;display:block}
+.cform input,.cform textarea,.cform select{width:100%;padding:.85rem 1.1rem;border:1px solid var(--border);border-radius:12px;font-family:'Outfit',sans-serif;font-size:.88rem;color:var(--ink);background:var(--white);outline:none;transition:border-color .2s,box-shadow .2s;resize:none;appearance:none}
+.cform input:focus,.cform textarea:focus,.cform select:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(107,144,128,.1)}
+.cform textarea{min-height:130px}
+.hp-field{position:absolute !important;left:-9999px !important;width:1px !important;height:1px !important;opacity:0 !important;pointer-events:none !important}
+.cform-btn{background:var(--sage);color:var(--white);border:none;padding:.95rem 2.2rem;border-radius:50px;font-family:'Outfit',sans-serif;font-size:.9rem;font-weight:500;cursor:pointer;letter-spacing:.03em;transition:background .2s,transform .15s;align-self:flex-start}
+.cform-btn:hover:not(:disabled){background:var(--ink);transform:translateY(-2px)}
+.cform-btn:disabled{opacity:.7;cursor:not-allowed;transform:none}
+.form-status{margin-top:.5rem;padding:1rem 1.1rem;border-radius:12px;font-size:.88rem;line-height:1.6;display:none}
+.form-status.visible{display:block}
+.form-status.info{display:block;background:var(--sage-pale);border:1px solid var(--sage-light);color:var(--ink-mid)}
+.form-status.success{display:block;background:#eef7f0;border:1px solid #b8dbc2;color:#2d5a36}
+.form-status.error{display:block;background:var(--clay-pale);border:1px solid var(--clay-light);color:var(--ink)}
+.form-status a{color:var(--sage);font-weight:500;text-decoration:underline}
+.form-status a:hover{color:var(--ink)}
+footer{background:var(--ink);padding:40px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:40px}
+.foot-logo{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--white)}
+.foot-logo em{font-style:italic;color:var(--sage-light);margin:0 .12em}
+footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
+.foot-links{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}
+.foot-fb{color:rgba(255,255,255,.45);text-decoration:none;font-size:.76rem;border:1px solid rgba(255,255,255,.15);padding:.35rem .9rem;border-radius:50px;transition:color .2s,border-color .2s}
+.foot-fb:hover{color:var(--sage-light);border-color:var(--sage)}
+@media(max-width:900px){nav ul{display:none}.nav-cta{display:none}.hamburger{display:flex}.form-grid{grid-template-columns:1fr;gap:2.5rem}}
+@media(max-width:600px){nav{padding:0 5%;height:62px}.mobile-menu{top:62px;padding:1.2rem 5%}.page-wrap{padding:100px 5% 60px}.page-title{font-size:2.1rem}.form-card{padding:1.5rem}.cform-btn{width:100%;text-align:center;justify-content:center}footer{flex-direction:column;align-items:flex-start;padding:32px 5%;gap:.75rem}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="logo">
+    <img src="src/logo.jpg" alt="Logo Psico & Grafo" class="logo-img">
+    <span class="logo-text">Psico <em>&</em> Grafo</span>
+  </a>
+  <ul>
+    <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+    <li><a href="index.html#psicologia">Psicología</a></li>
+    <li><a href="index.html#grafologia">Grafología</a></li>
+    <li><a href="formulario.html">Contacto</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+  </ul>
+  <a href="formulario.html" class="nav-cta">Agendá una consulta</a>
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html#sobre-mi" onclick="closeMobileMenu()">Sobre mí</a>
+  <a href="index.html#psicologia" onclick="closeMobileMenu()">Psicología</a>
+  <a href="index.html#grafologia" onclick="closeMobileMenu()">Grafología</a>
+  <a href="formulario.html" onclick="closeMobileMenu()">Contacto</a>
+  <a href="index.html#faq" onclick="closeMobileMenu()">FAQ</a>
+  <a href="formulario.html" class="mob-cta" onclick="closeMobileMenu()">Agendá una consulta</a>
+</div>
+
+<main class="page-wrap">
+  <p class="sec-label">Contacto</p>
+  <h1 class="page-title">Formulario de contacto</h1>
+  <p class="page-lead">Completá el formulario y te respondo a la brevedad. También podés escribirme directamente por WhatsApp o email si lo preferís.</p>
+
+  <div class="form-grid">
+    <div class="form-info">
+      <p>Contame brevemente qué necesitás. Todas las consultas son confidenciales y la atención es <strong>100% online</strong> para todo el país y Latinoamérica.</p>
+      <div class="contact-links">
+        <a href="https://wa.me/541123904323?text=Hola%20Marisa%2C%20quiero%20consultar%20por%20un%20servicio" class="contact-link" target="_blank" rel="noopener">
+          <div class="link-ico">WA</div>
+          <div class="link-txt">
+            <strong>WhatsApp</strong>
+            <span>+54 9 11 2390-4323</span>
+          </div>
+        </a>
+        <a href="mailto:marisa.martinez.lujan@gmail.com?subject=Consulta%20desde%20el%20formulario" class="contact-link">
+          <div class="link-ico">@</div>
+          <div class="link-txt">
+            <strong>Email</strong>
+            <span>marisa.martinez.lujan@gmail.com</span>
+          </div>
+        </a>
+      </div>
+      <div class="notice-box">
+        <h3>Secreto profesional</h3>
+        <p>La información que compartas se trata con confidencialidad profesional. Podés leer más en <a href="privacidad.html">Política de privacidad</a>.</p>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <!--
+        ENDPOINT FORMSUBMIT (AJAX):
+        Reemplazá TU_CORREO_O_HASH por tu correo o el alias/hash de FormSubmit una vez confirmado el alta.
+        Ejemplo: https://formsubmit.co/ajax/marisa.martinez.lujan@gmail.com
+        o:      https://formsubmit.co/ajax/tu-hash-confirmado
+      -->
+      <form id="contact-form" class="cform" action="https://formsubmit.co/ajax/TU_CORREO_O_HASH" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Nueva consulta desde psicoygrafo.com.ar (formulario)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div>
+          <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" autocomplete="name" required>
+        </div>
+
+        <div>
+          <label for="contacto">Email o WhatsApp <span aria-hidden="true">*</span></label>
+          <input type="text" id="contacto" name="contacto" placeholder="ej: tu@email.com o +54 9 11 ..." autocomplete="tel email" required>
+        </div>
+
+        <div>
+          <label for="servicio">¿Qué servicio necesitás? <span aria-hidden="true">*</span></label>
+          <select id="servicio" name="servicio" required>
+            <option value="" disabled selected>Seleccioná una opción</option>
+            <option value="Terapia psicológica online">Terapia psicológica online</option>
+            <option value="Terapia de pareja">Terapia de pareja</option>
+            <option value="Informe grafológico de personalidad">Informe grafológico de personalidad</option>
+            <option value="Compatibilidad de pareja / análisis grafológico">Compatibilidad de pareja / análisis grafológico</option>
+            <option value="Selección de personal">Selección de personal</option>
+            <option value="Pericias judiciales">Pericias judiciales</option>
+            <option value="Análisis grafológico evolutivo para niños/adolescentes">Análisis grafológico evolutivo para niños/adolescentes</option>
+            <option value="Consulta integral">Consulta integral</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+          <textarea id="mensaje" name="mensaje" placeholder="Contame brevemente tu situación o consulta..." required></textarea>
+        </div>
+
+        <!-- Honeypot antispam (no completar) -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="_honey">No completar</label>
+          <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="cform-btn" id="submit-btn">Enviar consulta</button>
+        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-logo">Psico <em>&</em> Grafo</div>
+  <div class="foot-links">
+    <a href="https://www.facebook.com/GrafologosPublicos" class="foot-fb" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/psico_y_grafo" class="foot-fb" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@psico_y_grafo" class="foot-fb" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://maternidadycrianza.netlify.app/" class="foot-fb" target="_blank" rel="noopener">Maternidad y Crianza</a>
+    <a href="https://grafologia-integral.web.app/" class="foot-fb" target="_blank" rel="noopener">Grafología Integral</a>
+    <a href="privacidad.html" class="foot-fb">Privacidad</a>
+  </div>
+  <p>© 2025 Lic. Marisa Martínez — Todos los derechos reservados</p>
+</footer>
+
+<script>
+(function(){
+  const btn = document.getElementById('hamburger');
+  const menu = document.getElementById('mobile-menu');
+  if(btn && menu){
+    btn.addEventListener('click', function(){
+      btn.classList.toggle('open');
+      menu.classList.toggle('open');
+    });
+  }
+  window.closeMobileMenu = function(){
+    const b = document.getElementById('hamburger');
+    const m = document.getElementById('mobile-menu');
+    if(b) b.classList.remove('open');
+    if(m) m.classList.remove('open');
+  };
+})();
+</script>
+<script>
+(function(){
+  const form = document.getElementById('contact-form');
+  const statusEl = document.getElementById('form-status');
+  const submitBtn = document.getElementById('submit-btn');
+  const WA_URL = 'https://wa.me/541123904323?text=' + encodeURIComponent('Hola Marisa, quiero consultar por un servicio (tuve un problema al enviar el formulario).');
+
+  function setStatus(type, html){
+    statusEl.className = 'form-status visible ' + type;
+    statusEl.innerHTML = html;
+  }
+
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    statusEl.className = 'form-status';
+    statusEl.innerHTML = '';
+
+    // Honeypot
+    const honey = form.querySelector('input[name="_honey"]');
+    if(honey && honey.value.trim() !== ''){
+      setStatus('success', 'Mensaje enviado correctamente. Te responderé a la brevedad.');
+      form.reset();
+      return;
+    }
+
+    // Validación simple HTML5
+    if(!form.checkValidity()){
+      form.reportValidity();
+      return;
+    }
+
+    const endpoint = form.getAttribute('action') || '';
+    if(endpoint.includes('TU_CORREO_O_HASH')){
+      setStatus('error', 'El formulario aún no está configurado. Escribime por WhatsApp: <a href="' + WA_URL + '" target="_blank" rel="noopener">+54 9 11 2390-4323</a>.');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = 'Enviando...';
+    setStatus('info', 'Enviando tu consulta, un momento por favor…');
+
+    try{
+      const formData = new FormData(form);
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      let data = null;
+      try{ data = await res.json(); }catch(_){ /* ignore */ }
+
+      if(res.ok){
+        setStatus('success', '¡Gracias! Tu consulta fue enviada correctamente. Te responderé a la brevedad (revisá también spam si no ves respuesta).');
+        form.reset();
+      } else {
+        const msg = (data && (data.message || data.error)) ? (data.message || data.error) : 'No se pudo enviar el mensaje.';
+        setStatus('error', msg + ' Si el problema persiste, escribime por WhatsApp: <a href="' + WA_URL + '" target="_blank" rel="noopener">+54 9 11 2390-4323</a>.');
+      }
+    } catch(err){
+      setStatus('error', 'Error de conexión al enviar. Probá nuevamente o escribime por WhatsApp: <a href="' + WA_URL + '" target="_blank" rel="noopener">+54 9 11 2390-4323</a>.');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    }
+  });
+})();
+</script>
+</body>
+</html>
