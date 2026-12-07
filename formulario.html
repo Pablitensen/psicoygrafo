@@ -1,13 +1,32 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NE4CTSZ12N"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NE4CTSZ12N');
+(function(){
+  var k='psicoygrafo_cookie_consent', c=localStorage.getItem(k);
+  function ga(){
+    if(document.getElementById('ga-script'))return;
+    var s=document.createElement('script');
+    s.id='ga-script';s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-NE4CTSZ12N';
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){dataLayer.push(arguments);};
+    gtag('js',new Date());gtag('config','G-NE4CTSZ12N',{anonymize_ip:true});
+  }
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=window.gtag||function(){dataLayer.push(arguments);};
+  if(c==='accepted'){ga();return;}
+  if(c){return;}
+  document.addEventListener('DOMContentLoaded', function(){
+    var b=document.createElement('div');
+    b.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:700px;margin:0 auto;z-index:999;background:#fff;border:1px solid #ccc;border-radius:14px;padding:14px 16px;font:14px/1.5 system-ui,sans-serif;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:0 10px 40px rgba(0,0,0,.15)';
+    b.innerHTML='<span style="flex:1;min-width:220px">Usamos cookies técnicas y de medición anónima (Google Analytics). <a href="/privacidad" style="color:#1d4a3b">Más info</a></span><div style="display:flex;gap:8px;flex-shrink:0"><button id="ck-r" style="border:1px solid #ccc;border-radius:50px;padding:8px 14px;background:#f6faf8;cursor:pointer;font:inherit">Solo esenciales</button><button id="ck-a" style="border:0;border-radius:50px;padding:8px 16px;background:#1d4a3b;color:#fff;cursor:pointer;font:inherit">Aceptar</button></div>';
+    document.body.appendChild(b);
+    document.getElementById('ck-a').onclick=function(){localStorage.setItem(k,'accepted');b.remove();ga();};
+    document.getElementById('ck-r').onclick=function(){localStorage.setItem(k,'essential');b.remove();};
+  });
+})();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,7 +35,7 @@
 <meta name="robots" content="index, follow">
 <meta name="author" content="Lic. Marisa Martínez">
 <meta name="theme-color" content="#6b9080">
-<link rel="icon" type="image/jpeg" href="src/logo.jpg">
+<link rel="icon" type="image/png" href="src/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="canonical" href="https://psicoygrafo.com.ar/formulario.html">
@@ -110,7 +129,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
 <body>
 <nav>
   <a href="index.html" class="logo">
-    <img src="src/logo.jpg" alt="Logo Psico & Grafo" class="logo-img">
+    <img src="src/apple-touch-icon.png" alt="Logo Psico & Grafo" class="logo-img">
     <span class="logo-text">Psico <em>&</em> Grafo</span>
   </a>
   <ul>
@@ -143,7 +162,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
     <div class="form-info">
       <p>Contame brevemente qué necesitás. Todas las consultas son confidenciales y la atención es <strong>100% online</strong> para todo el país y Latinoamérica.</p>
       <div class="contact-links">
-        <a href="https://wa.me/541123904323?text=Hola%20Marisa%2C%20quiero%20consultar%20por%20un%20servicio" class="contact-link" target="_blank" rel="noopener">
+        <a href="https://wa.me/5491123904323?text=Hola%20Marisa%2C%20quiero%20consultar%20por%20un%20servicio" class="contact-link" target="_blank" rel="noopener">
           <div class="link-ico">WA</div>
           <div class="link-txt">
             <strong>WhatsApp</strong>
@@ -160,7 +179,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
       </div>
       <div class="notice-box">
         <h3>Secreto profesional</h3>
-        <p>La información que compartas se trata con confidencialidad profesional. Podés leer más en <a href="privacidad.html">Política de privacidad</a>.</p>
+        <p>La información que compartas se trata con confidencialidad profesional. Podés leer más en <a href="/privacidad">Política de privacidad</a>.</p>
       </div>
     </div>
 
@@ -171,7 +190,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
         Ejemplo: https://formsubmit.co/ajax/marisa.martinez.lujan@gmail.com
         o:      https://formsubmit.co/ajax/tu-hash-confirmado
       -->
-      <form id="contact-form" class="cform" action="https://formsubmit.co/ajax/TU_CORREO_O_HASH" method="POST" novalidate>
+      <form id="contact-form" class="cform" action="https://formsubmit.co/ajax/marisa.martinez.lujan@gmail.com" method="POST" novalidate>
         <input type="hidden" name="_subject" value="Nueva consulta desde psicoygrafo.com.ar (formulario)">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
@@ -227,9 +246,9 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
     <a href="https://www.tiktok.com/@psico_y_grafo" class="foot-fb" target="_blank" rel="noopener">TikTok</a>
     <a href="https://maternidadycrianza.netlify.app/" class="foot-fb" target="_blank" rel="noopener">Maternidad y Crianza</a>
     <a href="https://grafologia-integral.web.app/" class="foot-fb" target="_blank" rel="noopener">Grafología Integral</a>
-    <a href="privacidad.html" class="foot-fb">Privacidad</a>
+    <a href="/privacidad" class="foot-fb">Privacidad</a>
   </div>
-  <p>© 2025 Lic. Marisa Martínez — Todos los derechos reservados</p>
+  <p>© 2026 Lic. Marisa Martinez Lujan · MN 676716 · Todos los derechos reservados</p>
 </footer>
 
 <script>
@@ -255,7 +274,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
   const form = document.getElementById('contact-form');
   const statusEl = document.getElementById('form-status');
   const submitBtn = document.getElementById('submit-btn');
-  const WA_URL = 'https://wa.me/541123904323?text=' + encodeURIComponent('Hola Marisa, quiero consultar por un servicio (tuve un problema al enviar el formulario).');
+  const WA_URL = 'https://wa.me/5491123904323?text=' + encodeURIComponent('Hola Marisa, quiero consultar por un servicio (tuve un problema al enviar el formulario).');
 
   function setStatus(type, html){
     statusEl.className = 'form-status visible ' + type;

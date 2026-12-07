@@ -1,25 +1,44 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NE4CTSZ12N"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NE4CTSZ12N');
+(function(){
+  var k='psicoygrafo_cookie_consent', c=localStorage.getItem(k);
+  function ga(){
+    if(document.getElementById('ga-script'))return;
+    var s=document.createElement('script');
+    s.id='ga-script';s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-NE4CTSZ12N';
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){dataLayer.push(arguments);};
+    gtag('js',new Date());gtag('config','G-NE4CTSZ12N',{anonymize_ip:true});
+  }
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=window.gtag||function(){dataLayer.push(arguments);};
+  if(c==='accepted'){ga();return;}
+  if(c){return;}
+  document.addEventListener('DOMContentLoaded', function(){
+    var b=document.createElement('div');
+    b.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:640px;margin:0 auto;z-index:999;background:#fff;border:1px solid #ccc;border-radius:14px;padding:14px 16px;font:14px/1.5 system-ui,sans-serif;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 10px 40px rgba(0,0,0,.15)';
+    b.innerHTML='<span>Usamos cookies de medición anónima. <a href="#cookies-y-google-analytics" style="color:#1d4a3b">Más info</a></span><div style="display:flex;gap:8px;flex-shrink:0"><button id="ck-r" style="border:1px solid #ccc;border-radius:50px;padding:8px 14px;background:#f6faf8;cursor:pointer">Solo esenciales</button><button id="ck-a" style="border:0;border-radius:50px;padding:8px 16px;background:#1d4a3b;color:#fff;cursor:pointer">Aceptar</button></div>';
+    document.body.appendChild(b);
+    document.getElementById('ck-a').onclick=function(){localStorage.setItem(k,'accepted');b.remove();ga();};
+    document.getElementById('ck-r').onclick=function(){localStorage.setItem(k,'essential');b.remove();};
+  });
+})();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad | Psico & Grafo - Lic. Marisa Martínez</title>
-<meta name="description" content="Política de privacidad y confidencialidad de Psico & Grafo (Lic. Marisa Martínez).">
+<title>Política de privacidad | Psico & Grafo - Lic. Marisa Martinez Lujan</title>
+<meta name="description" content="Política de privacidad, cookies y protección de datos personales de Psico & Grafo (Lic. Marisa Martinez Lujan, MN 676716).">
 <meta name="robots" content="index, follow">
-<meta name="author" content="Lic. Marisa Martínez">
+<meta name="author" content="Lic. Marisa Martinez Lujan">
 <meta name="theme-color" content="#6b9080">
-<link rel="icon" type="image/jpeg" href="src/logo.jpg">
+<link rel="icon" type="image/png" href="src/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="canonical" href="https://psicoygrafo.com.ar/privacidad.html">
+<link rel="canonical" href="https://psicoygrafo.com.ar/privacidad">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -66,9 +85,16 @@ nav ul a:hover::after{width:100%}
 .page h1{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:1rem}
 .page .lead{font-size:.95rem;color:var(--ink-mid);font-weight:300;line-height:1.8;margin-bottom:2rem}
 .page h2{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--ink);margin:2rem 0 .75rem}
-.page p{font-size:.92rem;color:var(--ink-mid);font-weight:300;line-height:1.85;margin-bottom:1rem}
+.page p,.page li{font-size:.92rem;color:var(--ink-mid);font-weight:300;line-height:1.85}
+.page p{margin-bottom:1rem}
+.page ul{margin:0 0 1rem 1.2rem}
+.page li{margin-bottom:.35rem}
 .page a{color:var(--sage);text-decoration:underline}
 .page a:hover{color:var(--ink)}
+.cookie-config{margin-top:1rem;background:var(--sage-pale);border:1px solid var(--sage-light);border-radius:14px;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.cookie-config span{font-size:.88rem;color:var(--ink-mid)}
+.cookie-config button{background:var(--sage);color:#fff;border:none;border-radius:50px;padding:.55rem 1.1rem;font:inherit;font-size:.82rem;cursor:pointer}
+.cookie-config button:hover{background:var(--ink)}
 footer{background:var(--ink);padding:40px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 .foot-logo{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--white)}
 .foot-logo em{font-style:italic;color:var(--sage-light);margin:0 .12em}
@@ -83,7 +109,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
 <body>
 <nav>
   <a href="index.html" class="logo">
-    <img src="src/logo.jpg" alt="Logo Psico & Grafo" class="logo-img">
+    <img src="src/apple-touch-icon.png" alt="Logo Psico & Grafo" class="logo-img">
     <span class="logo-text">Psico <em>&</em> Grafo</span>
   </a>
   <ul>
@@ -109,19 +135,35 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
 <main class="page">
   <p class="sec-label" style="font-size:.7rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:.6rem;">Legal</p>
   <h1>Política de privacidad</h1>
-  <p class="lead">En Psico &amp; Grafo (Lic. Marisa Martínez, MN 676716) respetamos tu privacidad y la confidencialidad de la información que compartís.</p>
+  <p class="lead">En Psico &amp; Grafo respetamos tu privacidad y la confidencialidad de la información que compartís. Esta política describe qué datos se tratan en este sitio, con qué finalidad y cómo podés ejercer tus derechos.</p>
+
+  <h2>Responsable del tratamiento</h2>
+  <p><strong>Responsable:</strong> Lic. Marisa Martinez Lujan (MN 676716), psicóloga y perito grafóloga.<br>
+  <strong>Contacto:</strong> <a href="mailto:marisa.martinez.lujan@gmail.com">marisa.martinez.lujan@gmail.com</a> · WhatsApp: <a href="https://wa.me/5491123904323" target="_blank" rel="noopener">+54 9 11 2390-4323</a><br>
+  <strong>Ubicación:</strong> Ciudad Autónoma de Buenos Aires, Argentina (atención online).</p>
 
   <h2>Datos que podés enviar</h2>
-  <p>A través del formulario de contacto podés enviar datos como tu nombre, medio de contacto (email o WhatsApp) y el contenido de tu mensaje. Esa información se utiliza únicamente para responder tu consulta y coordinar un posible proceso terapéutico o de análisis profesional.</p>
+  <p>A través del formulario de contacto podés enviar datos como tu nombre, medio de contacto (email o WhatsApp) y el contenido de tu mensaje. Esa información se utiliza únicamente para responder tu consulta y coordinar un posible proceso terapéutico o de análisis profesional. No se venden ni ceden datos personales con fines comerciales.</p>
 
   <h2>Secreto profesional</h2>
   <p>Como profesional de la psicología, rige el secreto profesional conforme a la normativa y al código de ética correspondiente. La información compartida en el marco de la consulta se trata con estricta confidencialidad, salvo situaciones excepcionales previstas por ley.</p>
 
   <h2>Cómo se envían los mensajes</h2>
-  <p>Los mensajes enviados desde el formulario pueden procesarse mediante servicios de terceros (por ejemplo, FormSubmit) para su entrega por correo electrónico. Te recomendamos no incluir información sensible innecesaria en el primer mensaje; profundizaremos lo necesario en la consulta.</p>
+  <p>Los mensajes enviados desde el formulario se procesan mediante el servicio de terceros <strong>FormSubmit</strong> para su entrega por correo electrónico. Te recomendamos no incluir información sensible innecesaria en el primer mensaje; lo necesario se profundiza en la consulta.</p>
+
+  <h2 id="cookies-y-google-analytics">Cookies y Google Analytics</h2>
+  <p>Este sitio utiliza cookies/local storage técnicos para recordar tu elección sobre cookies (<code>psicoygrafo_cookie_consent</code>). Solo si aceptás las cookies de medición, se carga <strong>Google Analytics</strong> (ID de medición: G-NE4CTSZ12N) para obtener estadísticas anónimas de uso del sitio (por ejemplo, páginas visitadas e interacciones generales). La medición se configura con anonimización de IP. Podés rechazar las cookies de medición y seguir navegando con las esenciales. Para cambiar o retirar tu consentimiento, usá el botón «Configurar cookies» que aparece a continuación.</p>
+  <div class="cookie-config">
+    <span>Podés cambiar tu elección de cookies en cualquier momento.</span>
+    <button type="button" id="cookie-settings">Configurar cookies</button>
+  </div>
+
+  <h2>Derechos de las personas titulares de datos</h2>
+  <p>De acuerdo con la <strong>Ley 25.326 de Protección de los Datos Personales</strong> y normas complementarias, tenés derecho a solicitar el acceso, rectificación, actualización y supresión de tus datos personales. Para ejercer estos derechos, podés escribir a <a href="mailto:marisa.martinez.lujan@gmail.com">marisa.martinez.lujan@gmail.com</a>.</p>
+  <p>Si considerás que el tratamiento de tus datos no cumple la normativa, podés presentar un reclamo ante la <strong>AAIP</strong> (Agencia de Acceso a la Información Pública), órgano de control de la Ley 25.326. Más información en <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener">www.argentina.gob.ar/aaip</a>.</p>
 
   <h2>Contacto</h2>
-  <p>Si tenés dudas sobre esta política, podés escribir a <a href="mailto:marisa.martinez.lujan@gmail.com">marisa.martinez.lujan@gmail.com</a> o por WhatsApp al <a href="https://wa.me/541123904323" target="_blank" rel="noopener">+54 9 11 2390-4323</a>.</p>
+  <p>Si tenés dudas sobre esta política o sobre el tratamiento de tus datos, podés escribir a <a href="mailto:marisa.martinez.lujan@gmail.com">marisa.martinez.lujan@gmail.com</a> o por WhatsApp al <a href="https://wa.me/5491123904323" target="_blank" rel="noopener">+54 9 11 2390-4323</a>.</p>
 
   <p style="margin-top:2rem;"><a href="index.html">← Volver al inicio</a> &nbsp;·&nbsp; <a href="formulario.html">Ir al formulario de contacto</a></p>
 </main>
@@ -133,14 +175,14 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
     <a href="https://www.tiktok.com/@psico_y_grafo" class="foot-fb" target="_blank" rel="noopener">TikTok</a>
     <a href="https://maternidadycrianza.netlify.app/" class="foot-fb" target="_blank" rel="noopener">Maternidad y Crianza</a>
     <a href="https://grafologia-integral.web.app/" class="foot-fb" target="_blank" rel="noopener">Grafología Integral</a>
-    <a href="privacidad.html" class="foot-fb">Privacidad</a>
+    <a href="/privacidad" class="foot-fb">Privacidad</a>
   </div>
-  <p>© 2025 Lic. Marisa Martínez — Todos los derechos reservados</p>
+  <p>© 2026 Lic. Marisa Martinez Lujan · MN 676716 · Todos los derechos reservados</p>
 </footer>
 <script>
 (function(){
-  const btn = document.getElementById('hamburger');
-  const menu = document.getElementById('mobile-menu');
+  var btn = document.getElementById('hamburger');
+  var menu = document.getElementById('mobile-menu');
   if(btn && menu){
     btn.addEventListener('click', function(){
       btn.classList.toggle('open');
@@ -148,11 +190,19 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.3)}
     });
   }
   window.closeMobileMenu = function(){
-    const b = document.getElementById('hamburger');
-    const m = document.getElementById('mobile-menu');
+    var b = document.getElementById('hamburger');
+    var m = document.getElementById('mobile-menu');
     if(b) b.classList.remove('open');
     if(m) m.classList.remove('open');
   };
+  var settings = document.getElementById('cookie-settings');
+  if(settings){
+    settings.addEventListener('click', function(){
+      localStorage.removeItem('psicoygrafo_cookie_consent');
+      alert('Preferencia de cookies borrada. Al recargar la página podrás elegir nuevamente.');
+      window.location.reload();
+    });
+  }
 })();
 </script>
 </body>
